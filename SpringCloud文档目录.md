@@ -26,3 +26,9 @@ Global locks 全局锁
 Leadership election and cluster state 领导选举和集群状态
 
 Distributed messaging 分布式消息传递
+
+
+###########################
+日日顺--拥有领先技术的智慧物流平台
+欢迎您的加盟
+##########################
